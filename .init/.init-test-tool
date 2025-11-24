@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/home/kavia/workspace/code-generation/career-connect-platform-41098-41108/career_platform_frontend"
+}
